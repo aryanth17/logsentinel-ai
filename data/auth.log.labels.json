@@ -1,0 +1,18 @@
+[
+  {
+    "type": "brute_force",
+    "ip": "185.220.101.34"
+  },
+  {
+    "type": "password_spray",
+    "ip": "45.155.205.99"
+  },
+  {
+    "type": "compromise",
+    "ip": "103.75.190.12"
+  },
+  {
+    "type": "low_and_slow",
+    "ip": "91.92.250.7"
+  }
+]
